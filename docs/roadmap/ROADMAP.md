@@ -5,8 +5,8 @@ Architecture v0.1. Advance by useful milestone outcomes, not arbitrary test volu
 | ID | Milestone | State | Completion outcome |
 | --- | --- | --- | --- |
 | M0 | Repository creation | Complete | Independent private repository exists |
-| M1 | Architectural foundation | Documentation established; owner review pending | Approved architecture, rules, directory responsibilities and roadmap recorded |
-| M2 | Upstream source acquisition | Pending authorization | Verify candidates, licenses and versions; acquire permitted pinned material; record provenance |
+| M1 | Architectural foundation | Complete — owner approved | Approved architecture, rules, directory responsibilities and roadmap recorded |
+| M2 | Upstream source acquisition | In progress — seven pinned; checkout verification pending | Verify candidates, licenses and versions; acquire permitted pinned material; record provenance |
 | M3 | Deep reverse engineering | Planned | Evidence-linked account of each relevant framework's mechanisms and limits |
 | M4 | Comparative analysis and capability synthesis | Planned | Capability matrix, redundancy resolution and recommended authoritative owners |
 | M5 | Unified skill engineering methodology | Planned | Canonical lifecycle, contracts, quality criteria and operating modes |
@@ -20,3 +20,7 @@ Architecture v0.1. Advance by useful milestone outcomes, not arbitrary test volu
 ## M2 scope
 
 Candidate discovery and acquisition only. Inspect original licenses and dependencies before copying. Record immutable commit/tag, retrieval date, license, scope, intended role, and integration restrictions. Preserve notices. Do not run upstream scripts or adopt executable code at this stage. An unavailable or unsuitable candidate is a documented finding, not a reason to stall unrelated work.
+
+## M2 checkpoint — 2026-12-13
+
+See [ADR-0002](../decisions/ADR-0002.md) and [source manifest](../../upstream/sources.yaml). Six pinned submodules configured; one reference-only source due to licensing. Local checkout is unverified due to network access. M3 remains pending authorization; remote research is feasible once authorized.

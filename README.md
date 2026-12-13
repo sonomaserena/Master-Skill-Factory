@@ -4,7 +4,7 @@ A modular, cross-platform skill engineering system that orchestrates specialized
 
 ## Project status
 
-Architecture v0.1 approved by the project owner on 2026-12-13. M1 establishes the documentation foundation only. No upstream code has been acquired, no engines are implemented, and no skill or plugin has been deployed.
+Architecture v0.1 and M1 approved on 2026-12-13. M2 verified seven remote revisions and configured six pinned submodules plus one reference-only source; local checkout verification remains pending. No engines are implemented and no skill or plugin has been deployed.
 
 ## Start here
 
@@ -12,7 +12,9 @@ Architecture v0.1 approved by the project owner on 2026-12-13. M1 establishes th
 - [Canonical architecture](docs/architecture/ARCHITECTURE.md)
 - [Milestone roadmap](docs/roadmap/ROADMAP.md)
 - [Architecture decision record](docs/decisions/ADR-0001.md)
-- [Candidate source registry](upstream/sources.yaml)
+- [Pinned source registry](upstream/sources.yaml)
+- [Source library and checkout instructions](upstream/README.md)
+- [M2 acquisition review](docs/decisions/ADR-0002.md)
 - [Changelog](CHANGELOG.md)
 
 The factory is an independent project. ChatGPT, Codex and Claude are intended target platforms; compatibility remains to be demonstrated. Development is private.

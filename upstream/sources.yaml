@@ -1,54 +1,97 @@
 schema_version: 1
-status: candidate_inventory_only
-# URLs are from the approved planning discussion, not a completed license or availability audit.
-# No candidate has been imported or verified at a pinned revision.
+status: pinned_sources_checkout_unverified
+review_date: "2026-12-13"
+# Gitlinks pin six sources; the seventh is a public reference only.
+# No local checkout, dependency execution, reuse, or release clearance is claimed.
 sources:
   - id: openai-skills
     url: https://github.com/openai/skills
-    proposed_role: creation and scaffolding
-    revision: null
-    license: null
-    acquisition: pending_review
-    disposition: undecided
+    branch_observed: main
+    revision: 49f948faa9258a0c61caceaf225e179651397431
+    commit_date: "2026-06-24T02:36:12Z"
+    verified_on: "2026-12-13"
+    license: "Apache-2.0 for the two selected system skills; repository has individual skill licenses"
+    license_evidence: "skills/.system/skill-creator/LICENSE.txt; skills/.system/plugin-creator/LICENSE.txt"
+    proposed_role: "creation and scaffolding"
+    research_scope: "skills/.system/skill-creator; skills/.system/plugin-creator"
+    acquisition: gitlink_pinned_checkout_unverified
+    disposition: research_only_pending_adoption_review
+    restrictions: "Deprecated upstream; historical reference. No blanket repository license; examine each additional path before reuse."
   - id: openai-plugins
     url: https://github.com/openai/plugins
-    proposed_role: plugin packaging
-    revision: null
-    license: null
-    acquisition: pending_review
-    disposition: undecided
+    branch_observed: main
+    revision: 31d70cc1dabdeb08f4e12e9b2209de4d262e7f96
+    commit_date: "2026-12-10T22:55:23Z"
+    verified_on: "2026-12-13"
+    license: "Unresolved for target; mixed per-plugin licenses"
+    license_evidence: "No root LICENSE or target LICENSE found in tree; target LICENSE and LICENSE.txt returned 404"
+    proposed_role: "plugin packaging"
+    research_scope: ".agents/skills/plugin-creator"
+    acquisition: remote_reference_only
+    disposition: research_only_pending_adoption_review
+    restrictions: "Read public source for research; no checkout, vendoring, adaptation or redistribution of target until permission is established. Apache-2.0 legacy plugin creator is available in openai-skills."
   - id: anthropic-skills
     url: https://github.com/anthropics/skills
-    proposed_role: evaluation and optimization
-    revision: null
-    license: null
-    acquisition: pending_review
-    disposition: undecided
+    branch_observed: main
+    revision: c82f95bc9d46711013adb11f692bcd915f559ce0
+    commit_date: "2026-12-04T17:28:56Z"
+    verified_on: "2026-12-13"
+    license: "Apache-2.0 for selected skill; other paths have individual licenses"
+    license_evidence: "skills/skill-creator/LICENSE.txt"
+    proposed_role: "evaluation and optimization"
+    research_scope: "skills/skill-creator"
+    acquisition: gitlink_pinned_checkout_unverified
+    disposition: research_only_pending_adoption_review
+    restrictions: "Scope review to selected skill; check any other path individually. Preserve license, attribution and notices; mark modifications if adapted."
   - id: skill-seekers
     url: https://github.com/yusufkaraaslan/Skill_Seekers
-    proposed_role: knowledge ingestion
-    revision: null
-    license: null
-    acquisition: pending_review
-    disposition: undecided
+    branch_observed: development
+    revision: 7c9da8f5baeb99c1e99f73641eb5ff51ed4b6d23
+    commit_date: "2026-12-07T16:05:33Z"
+    verified_on: "2026-12-13"
+    license: "MIT"
+    license_evidence: "LICENSE"
+    proposed_role: "knowledge ingestion"
+    research_scope: "repository, excluding nested submodule"
+    acquisition: gitlink_pinned_checkout_unverified
+    disposition: research_only_pending_adoption_review
+    restrictions: "Default development branch selected as research snapshot, not stable release. Nested api/configs_repo excluded; no recursive checkout; inspect dependencies separately."
   - id: superpowers
     url: https://github.com/obra/superpowers
-    proposed_role: behavioral reliability
-    revision: null
-    license: null
-    acquisition: pending_review
-    disposition: undecided
+    branch_observed: main
+    revision: 522986dabe61efd8bee711a6ffe30df679cf6195
+    commit_date: "2026-12-12T00:00:15Z"
+    verified_on: "2026-12-13"
+    license: "MIT"
+    license_evidence: "LICENSE"
+    proposed_role: "behavioral reliability"
+    research_scope: "skills/writing-skills"
+    acquisition: gitlink_pinned_checkout_unverified
+    disposition: research_only_pending_adoption_review
+    restrictions: "Preserve MIT copyright and permission notice; no execution."
   - id: yao-meta-skill
     url: https://github.com/rootazero/meta-skill
-    proposed_role: lifecycle and governance
-    revision: null
-    license: null
-    acquisition: pending_review
-    disposition: undecided
+    branch_observed: main
+    revision: 21b243e0f56d517ef32d0b610cabed4129ac9ebd
+    commit_date: "2026-06-18T07:20:00Z"
+    verified_on: "2026-12-13"
+    license: "MIT"
+    license_evidence: "LICENSE"
+    proposed_role: "lifecycle and governance"
+    research_scope: "repository research"
+    acquisition: gitlink_pinned_checkout_unverified
+    disposition: research_only_pending_adoption_review
+    restrictions: "Preserve MIT copyright and permission notice; validate claims in later milestones."
   - id: skill-creator-pro
     url: https://github.com/zwbao/skill-creator-pro
-    proposed_role: comparative synthesis
-    revision: null
-    license: null
-    acquisition: pending_review
-    disposition: undecided
+    branch_observed: main
+    revision: af5f2e2095f05e9e44dd4a4f81e824e6ceffb10c
+    commit_date: "2026-06-01T01:22:27Z"
+    verified_on: "2026-12-13"
+    license: "MIT"
+    license_evidence: "LICENSE"
+    proposed_role: "comparative synthesis"
+    research_scope: "repository research"
+    acquisition: gitlink_pinned_checkout_unverified
+    disposition: research_only_pending_adoption_review
+    restrictions: "Preserve MIT notice; trace incorporated third-party material before adoption."

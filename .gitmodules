@@ -1,0 +1,29 @@
+[submodule "upstream/openai-skills"]
+	path = upstream/openai-skills
+	url = https://github.com/openai/skills.git
+	update = checkout
+
+[submodule "upstream/anthropic-skills"]
+	path = upstream/anthropic-skills
+	url = https://github.com/anthropics/skills.git
+	update = checkout
+
+[submodule "upstream/skill-seekers"]
+	path = upstream/skill-seekers
+	url = https://github.com/yusufkaraaslan/Skill_Seekers.git
+	update = checkout
+
+[submodule "upstream/superpowers"]
+	path = upstream/superpowers
+	url = https://github.com/obra/superpowers.git
+	update = checkout
+
+[submodule "upstream/yao-meta-skill"]
+	path = upstream/yao-meta-skill
+	url = https://github.com/rootazero/meta-skill.git
+	update = checkout
+
+[submodule "upstream/skill-creator-pro"]
+	path = upstream/skill-creator-pro
+	url = https://github.com/zwbao/skill-creator-pro.git
+	update = checkout
