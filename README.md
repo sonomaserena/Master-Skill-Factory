@@ -1,2 +1,18 @@
-# Master-Skill-Factory
+# Master Skill Factory
+
 A modular, cross-platform skill engineering system that orchestrates specialized engines for skill research, creation, evaluation, optimization, and deployment.
+
+## Project status
+
+Architecture v0.1 approved by the project owner on 2026-12-13. M1 establishes the documentation foundation only. No upstream code has been acquired, no engines are implemented, and no skill or plugin has been deployed.
+
+## Start here
+
+- [Project instructions](AGENTS.md)
+- [Canonical architecture](docs/architecture/ARCHITECTURE.md)
+- [Milestone roadmap](docs/roadmap/ROADMAP.md)
+- [Architecture decision record](docs/decisions/ADR-0001.md)
+- [Candidate source registry](upstream/sources.yaml)
+- [Changelog](CHANGELOG.md)
+
+The factory is an independent project. ChatGPT, Codex and Claude are intended target platforms; compatibility remains to be demonstrated. Development is private.

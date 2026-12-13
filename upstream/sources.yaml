@@ -1,0 +1,54 @@
+schema_version: 1
+status: candidate_inventory_only
+# URLs are from the approved planning discussion, not a completed license or availability audit.
+# No candidate has been imported or verified at a pinned revision.
+sources:
+  - id: openai-skills
+    url: https://github.com/openai/skills
+    proposed_role: creation and scaffolding
+    revision: null
+    license: null
+    acquisition: pending_review
+    disposition: undecided
+  - id: openai-plugins
+    url: https://github.com/openai/plugins
+    proposed_role: plugin packaging
+    revision: null
+    license: null
+    acquisition: pending_review
+    disposition: undecided
+  - id: anthropic-skills
+    url: https://github.com/anthropics/skills
+    proposed_role: evaluation and optimization
+    revision: null
+    license: null
+    acquisition: pending_review
+    disposition: undecided
+  - id: skill-seekers
+    url: https://github.com/yusufkaraaslan/Skill_Seekers
+    proposed_role: knowledge ingestion
+    revision: null
+    license: null
+    acquisition: pending_review
+    disposition: undecided
+  - id: superpowers
+    url: https://github.com/obra/superpowers
+    proposed_role: behavioral reliability
+    revision: null
+    license: null
+    acquisition: pending_review
+    disposition: undecided
+  - id: yao-meta-skill
+    url: https://github.com/rootazero/meta-skill
+    proposed_role: lifecycle and governance
+    revision: null
+    license: null
+    acquisition: pending_review
+    disposition: undecided
+  - id: skill-creator-pro
+    url: https://github.com/zwbao/skill-creator-pro
+    proposed_role: comparative synthesis
+    revision: null
+    license: null
+    acquisition: pending_review
+    disposition: undecided
